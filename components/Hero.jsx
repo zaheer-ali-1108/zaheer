@@ -138,7 +138,7 @@ export default function Hero() {
           <div className="flex justify-center relative">
             <div className="relative w-[280px] h-[280px] sm:w-[380px] sm:h-[380px] rounded-full overflow-hidden border-4 border-white shadow-xl bg-white">
               <Image
-                src="/zaheer.png"
+                src="/images/zaheer.png"
                 alt="Zaheer Ali"
                 width={400}
                 height={400}

@@ -23,7 +23,7 @@ export default function Education() {
             <div className="absolute -left-[53px] md:-left-[69px] top-1 w-10 h-10 md:w-14 md:h-14 rounded-full overflow-hidden border-2 border-white shadow-md bg-white flex items-center justify-center transition-all duration-300 group-hover:scale-110 group-hover:border-indigo-500 group-hover:shadow-indigo-100">
               <div className="relative w-full h-full p-1.5 bg-slate-50 flex items-center justify-center">
                 <Image
-                  src="/University of Gujrat.png"
+                  src="/images/University of Gujrat.png"
                   fill
                   sizes="(max-width: 768px) 40px, 56px"
                   className="object-contain p-1"
@@ -63,7 +63,7 @@ export default function Education() {
             <div className="absolute -left-[53px] md:-left-[69px] top-1 w-10 h-10 md:w-14 md:h-14 rounded-full overflow-hidden border-2 border-white shadow-md bg-white flex items-center justify-center transition-all duration-300 group-hover:scale-110 group-hover:border-indigo-500 group-hover:shadow-indigo-100">
               <div className="relative w-full h-full p-1.5 bg-slate-50 flex items-center justify-center">
                 <Image
-                  src="/images.jpg"
+                  src="/images/images.jpg"
                   fill
                   sizes="(max-width: 768px) 40px, 56px"
                   className="object-contain p-1"
