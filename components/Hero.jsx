@@ -63,7 +63,7 @@ export default function Hero() {
             <div className="relative shrink-0">
               <div className="relative w-28 h-28 xs:w-32 xs:h-32 sm:w-36 sm:h-36 rounded-full overflow-hidden border-2 border-white shadow-lg bg-white">
                 <Image
-                  src="/zaheer.png"
+                  src="/imageszaheer.png"
                   alt="Zaheer Ali"
                   width={170}
                   height={170}
